@@ -1,0 +1,33 @@
+/* Scoped Phase 3 demo styles — does not override existing Float components. */
+.p3-shell {max-width:1200px;margin:44px auto 70px;padding:0 24px;font-family:inherit;color:#292126}
+.p3-heading {margin:0 0 24px}
+.p3-heading h2 {font-size:clamp(27px,3.5vw,38px);line-height:1.18;margin:8px 0 10px;font-weight:700}
+.p3-heading p {max-width:750px;line-height:1.7;color:#685e63;font-size:14px}
+.p3-eyebrow {font-size:11px;letter-spacing:.15em;font-weight:800;color:#d83c61}
+.p3-columns {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.p3-panel {background:#fffaf9;border:1px solid #f1dfe0;border-radius:22px;padding:26px;min-width:0;box-shadow:0 12px 34px rgba(83,37,52,.045)}
+.p3-panel h3 {font-size:19px;margin:0 0 9px;color:#292126}
+.p3-muted {color:#77696e;line-height:1.55;font-size:13px;margin:5px 0 14px}
+.p3-empty {border-radius:12px;background:#fff1f1;padding:14px;color:#665b60;font-size:14px;line-height:1.5}
+.p3-form {display:flex;flex-direction:column;gap:10px}
+.p3-form label {font-size:13px;font-weight:700;margin-top:6px;color:#44363b}
+.p3-form input,.p3-form select {box-sizing:border-box;display:block;width:100%;min-width:0;min-height:45px;padding:10px 12px;border:1px solid #e8ccd1;border-radius:10px;background:white;font:inherit;color:#292126}
+.p3-form input:focus,.p3-form select:focus {outline:2px solid #f45272;outline-offset:1px}
+.p3-primary {border:0;border-radius:12px;background:#f45272;color:white;font:inherit;font-weight:700;padding:13px 16px;cursor:pointer;margin-top:9px}
+.p3-primary:hover {background:#d83c61}
+.p3-primary:disabled {opacity:.5;cursor:not-allowed}
+.p3-notice {font-size:13px;border-radius:12px;background:#fff0f3;padding:11px 14px;margin:5px 0;color:#7b2a43}
+.p3-warning {font-size:13px;color:#a42443;margin:0}
+.p3-costs {border-radius:13px;border:1px solid #f1dfe0;padding:15px;background:white;margin-top:8px}
+.p3-costs > div {display:flex;justify-content:space-between;gap:12px;font-size:13px;padding:7px 0}
+.p3-costs .p3-total {border-top:1px solid #f1dfe0;padding-top:12px;margin-top:4px;font-weight:800;font-size:15px}
+.p3-list {display:flex;flex-direction:column;gap:11px}
+.p3-list-item {border:1px solid #f1dfe0;border-radius:12px;background:white;padding:13px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.p3-list-item strong {font-size:14px}
+.p3-list-item p {font-size:12px;color:#77696e;margin:5px 0 0}
+.p3-actions {display:flex;gap:7px;flex-wrap:wrap}
+.p3-actions button {border:1px solid #efc4cc;border-radius:8px;background:#fff5f6;color:#7b2a43;padding:8px 10px;font-size:12px;cursor:pointer}
+.p3-actions button:hover {background:#ffe0e6}
+.p3-status {font-size:12px;font-weight:800;color:#d83c61;white-space:nowrap}
+.p3-wide {grid-column:1/-1}
+@media(max-width:740px) {.p3-shell{padding:0 16px}.p3-columns{grid-template-columns:1fr}.p3-panel{padding:19px}.p3-wide{grid-column:auto}.p3-list-item{align-items:flex-start;flex-direction:column}}

@@ -48,70 +48,61 @@ function BeautyDiscovery({ onLocationSelect }) {
     }
   }
 
-  
-return (
-  <section
-  className="location-search-section"
-  id="location-search"
->
-    <div className="location-search-header">
-      <p className="eyebrow">FIND YOUR NEXT WORKSPACE</p>
-      <h2>Where would you like to work?</h2>
-      <p>
-        Search your city to discover flexible beauty
-        workspaces near you.
-      </p>
-    </div>
-
-    <form
-      className="location-search-form"
-      onSubmit={(e) => {
-        e.preventDefault();
-        searchLocations();
-      }}
-    >
-      <input
-        type="text"
-        placeholder="Enter a city, e.g. Columbus or Atlanta"
-        value={city}
-        onChange={(e) => setCity(e.target.value)}
-      />
-
-      <button type="submit" disabled={loading}>
-        {loading ? "Searching..." : "Select Your Location"}
-      </button>
-    </form>
-
-    {error && <p className="error">{error}</p>}
-
-    {locations.length > 0 && (
-      <div className="location-results">
-        <p className="location-results-label">
-          Select your location:
-        </p>
-
-        <div className="location-options">
-          {locations.map((location) => (
-            <button
-              type="button"
-              className="location-option"
-              key={location.id}
-              onClick={() => {
-                onLocationSelect(location);
-                setLocations([]);
-              }}
-            >
-              <span>
-                {location.name}, {location.admin1}
-              </span>
-              <span>→</span>
-            </button>
-          ))}
-        </div>
+  return (
+    <section className="location-search-section" id="location-search">
+      <div className="location-search-header">
+        <p className="eyebrow">FIND YOUR NEXT WORKSPACE</p>
+        <h2>Where would you like to work?</h2>
+        <p>Search your city to discover flexible beauty workspaces near you.</p>
       </div>
-    )}
-  </section>
-);
+
+      <form
+        className="location-search-form"
+        onSubmit={(e) => {
+          e.preventDefault();
+          searchLocations();
+        }}
+      >
+        <input
+          type="text"
+          placeholder="Enter a city"
+          value={city}
+          onChange={(e) => setCity(e.target.value)}
+        />
+
+        <button type="submit" disabled={loading}>
+          {loading ? "Searching..." : "Select Your Location"}
+        </button>
+      </form>
+
+      {error && <p className="error">{error}</p>}
+
+      {locations.length > 0 && (
+        <div className="location-results">
+          <p className="location-results-label">Select your location:</p>
+
+          <div className="location-options">
+            {locations.map((location) => (
+              <button
+                type="button"
+                className="location-option"
+                key={location.id}
+                onClick={() => {
+                  onLocationSelect(location);
+                  setLocations([]);
+                }}
+              >
+                <span>
+                  {location.name}, {location.admin1}
+                </span>
+                <span>→</span>
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
+    </section>
+  );
 }
 
 export default BeautyDiscovery;
